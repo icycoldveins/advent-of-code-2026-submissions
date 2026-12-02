@@ -21,6 +21,7 @@ def func():
         pos = nxt
     print(dist)
 func()
+
         
 
 
